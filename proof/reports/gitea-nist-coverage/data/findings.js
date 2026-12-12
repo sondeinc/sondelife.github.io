@@ -178,8 +178,8 @@ window.__SCRIBE_FINDINGS__ = [
       "icuArgs": {
         "customerContext": 3,
         "familyTitle": "Access Control",
-        "present": 5,
-        "unsatisfied": 11
+        "present": 13,
+        "unsatisfied": 3
       },
       "msgid": "scribe.report.nistCoverage.familyFinding.summary",
       "provenance": "template",
@@ -206,7 +206,7 @@ window.__SCRIBE_FINDINGS__ = [
       "icuArgs": {
         "family": "AC",
         "familyTitle": "Access Control",
-        "present": 5,
+        "present": 13,
         "total": 19
       },
       "msgid": "scribe.report.nistCoverage.familyFinding.title",
@@ -410,8 +410,8 @@ window.__SCRIBE_FINDINGS__ = [
       "icuArgs": {
         "customerContext": 11,
         "familyTitle": "Configuration Management",
-        "present": 0,
-        "unsatisfied": 2
+        "present": 2,
+        "unsatisfied": 1
       },
       "msgid": "scribe.report.nistCoverage.familyFinding.summary",
       "provenance": "template",
@@ -438,7 +438,7 @@ window.__SCRIBE_FINDINGS__ = [
       "icuArgs": {
         "family": "CM",
         "familyTitle": "Configuration Management",
-        "present": 0,
+        "present": 2,
         "total": 14
       },
       "msgid": "scribe.report.nistCoverage.familyFinding.title",
@@ -526,8 +526,8 @@ window.__SCRIBE_FINDINGS__ = [
       "icuArgs": {
         "customerContext": 3,
         "familyTitle": "Identification and Authentication",
-        "present": 0,
-        "unsatisfied": 12
+        "present": 10,
+        "unsatisfied": 2
       },
       "msgid": "scribe.report.nistCoverage.familyFinding.summary",
       "provenance": "template",
@@ -554,7 +554,7 @@ window.__SCRIBE_FINDINGS__ = [
       "icuArgs": {
         "family": "IA",
         "familyTitle": "Identification and Authentication",
-        "present": 0,
+        "present": 10,
         "total": 15
       },
       "msgid": "scribe.report.nistCoverage.familyFinding.title",
@@ -642,8 +642,8 @@ window.__SCRIBE_FINDINGS__ = [
       "icuArgs": {
         "customerContext": 9,
         "familyTitle": "System and Communications Protection",
-        "present": 0,
-        "unsatisfied": 6
+        "present": 1,
+        "unsatisfied": 5
       },
       "msgid": "scribe.report.nistCoverage.familyFinding.summary",
       "provenance": "template",
@@ -670,7 +670,7 @@ window.__SCRIBE_FINDINGS__ = [
       "icuArgs": {
         "family": "SC",
         "familyTitle": "System and Communications Protection",
-        "present": 0,
+        "present": 1,
         "total": 15
       },
       "msgid": "scribe.report.nistCoverage.familyFinding.title",

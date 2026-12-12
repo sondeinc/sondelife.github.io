@@ -876,7 +876,7 @@ window.__SCRIBE_LOCALES__["es-US"] = {
     "scribe.report.nistCoverage.metric.sondeScore.body": {
       "fallback": false,
       "reviewed": true,
-      "text": "<strong>58</strong> / 1000 (6/103 controles cumplidos)"
+      "text": "<strong>262</strong> / 1000 (27/103 controles cumplidos)"
     },
     "scribe.report.nistCoverage.overview.body": {
       "fallback": false,
@@ -886,7 +886,7 @@ window.__SCRIBE_LOCALES__["es-US"] = {
     "scribe.report.nistCoverage.overview.issue.body": {
       "fallback": false,
       "reviewed": true,
-      "text": "6 controles están cumplidos, 41 no están cumplidos y 55 requieren contexto del cliente en lugar de etiquetarse incorrectamente como evidencia SSP."
+      "text": "27 controles están cumplidos, 21 no están cumplidos y 55 requieren contexto del cliente en lugar de etiquetarse incorrectamente como evidencia SSP."
     },
     "scribe.report.nistCoverage.overview.issue.label": {
       "fallback": false,

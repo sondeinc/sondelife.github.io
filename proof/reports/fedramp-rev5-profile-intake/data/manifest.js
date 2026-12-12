@@ -673,7 +673,7 @@ window.__SCRIBE_MANIFEST__ = {
     },
     {
       "assetId": "theme-daylight",
-      "defaultPath": "assets/immutable/theme-daylight.a3fd27c9ac932670.css",
+      "defaultPath": "assets/immutable/theme-daylight.006dd3f1fc83e3e9.css",
       "kind": "theme",
       "label": {
         "catalogDependency": {
@@ -708,7 +708,7 @@ window.__SCRIBE_MANIFEST__ = {
     },
     {
       "assetId": "theme-ultraviolet",
-      "defaultPath": "assets/immutable/theme-ultraviolet.6b69db45628fc2b8.css",
+      "defaultPath": "assets/immutable/theme-ultraviolet.23047cf6ffc942af.css",
       "kind": "theme",
       "label": {
         "catalogDependency": {
@@ -743,7 +743,7 @@ window.__SCRIBE_MANIFEST__ = {
     },
     {
       "assetId": "theme-infrared",
-      "defaultPath": "assets/immutable/theme-infrared.fe2f630c7fe0671c.css",
+      "defaultPath": "assets/immutable/theme-infrared.57bbe0f49b69a9ad.css",
       "kind": "theme",
       "label": {
         "catalogDependency": {
@@ -778,7 +778,7 @@ window.__SCRIBE_MANIFEST__ = {
     },
     {
       "assetId": "theme-high-contrast",
-      "defaultPath": "assets/immutable/theme-high-contrast.4ff79888a5ca76eb.css",
+      "defaultPath": "assets/immutable/theme-high-contrast.a9f6a4605629a856.css",
       "kind": "theme",
       "label": {
         "catalogDependency": {
@@ -2541,7 +2541,7 @@ window.__SCRIBE_MANIFEST__ = {
     ],
     "availableThemes": [
       {
-        "cssPath": "assets/immutable/theme-daylight.a3fd27c9ac932670.css",
+        "cssPath": "assets/immutable/theme-daylight.006dd3f1fc83e3e9.css",
         "label": {
           "catalogDependency": {
             "explicitLocales": [],
@@ -2574,7 +2574,7 @@ window.__SCRIBE_MANIFEST__ = {
         "themeId": "daylight"
       },
       {
-        "cssPath": "assets/immutable/theme-ultraviolet.6b69db45628fc2b8.css",
+        "cssPath": "assets/immutable/theme-ultraviolet.23047cf6ffc942af.css",
         "label": {
           "catalogDependency": {
             "explicitLocales": [],
@@ -2607,7 +2607,7 @@ window.__SCRIBE_MANIFEST__ = {
         "themeId": "ultraviolet"
       },
       {
-        "cssPath": "assets/immutable/theme-infrared.fe2f630c7fe0671c.css",
+        "cssPath": "assets/immutable/theme-infrared.57bbe0f49b69a9ad.css",
         "label": {
           "catalogDependency": {
             "explicitLocales": [],
@@ -2640,7 +2640,7 @@ window.__SCRIBE_MANIFEST__ = {
         "themeId": "infrared"
       },
       {
-        "cssPath": "assets/immutable/theme-high-contrast.4ff79888a5ca76eb.css",
+        "cssPath": "assets/immutable/theme-high-contrast.a9f6a4605629a856.css",
         "label": {
           "catalogDependency": {
             "explicitLocales": [],

@@ -15,7 +15,7 @@
   var OFF_TAB_NAME = "sonde-analytics-off";
   var LIFETIME = 15811200000;
   var BEACON_SRC = "https://static.cloudflareinsights.com/beacon.min.js";
-  var BEACON_CONFIG = "{\"token\":\"07871f5aa9e44ce2b83a37f8924fb4a6\",\"spa\":true}";
+  var BEACON_CONFIG = "{\"token\":\"627dee06dbbf4bd1bced3148b304fca5\",\"spa\":true}";
   var BANNER_SRC = "../assets/immutable/consent-banner.e5375b5fe93016c6.js";
   var RESET_ATTRIBUTE = 'data-sonde-preferences-reset';
   function insert(src, config) {
@@ -128,8 +128,8 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link id="sonde-active-platform-theme" rel="stylesheet" href="../assets/immutable/theme-airglow.1c68f85145a8170b.css">
-  <link rel="stylesheet" href="../assets/immutable/style.79b807fafefb5033.css">
-  <script src="../assets/immutable/navigation-rail.383c60fe9d907824.js" defer></script><script>(function () {
+  <link rel="stylesheet" href="../assets/immutable/style.cd2d7c11e05d9051.css">
+  <script src="../assets/immutable/navigation-rail.b1782bf2a2c32512.js" defer></script><script>(function () {
   var LIFETIMES = {"sonde-locale":31536000000,"sonde-platform-theme":31536000000,"sonde-theme":31536000000,"sonde-settings-sections":31536000000,"sonde-motion":31536000000};
   var OFFERED = {"sonde-locale":["en-US"],"sonde-platform-theme":["airglow","ultraviolet","infrared","high-contrast"],"sonde-theme":["auto","light","dark"],"sonde-motion":["normal","reduce","auto"]};
   var CONSENT_KEY = "sonde-analytics-consent";
@@ -1019,17 +1019,19 @@
           </span>
           <span class="sl-contact-cell">
             <label class="contact-field">
-              <span data-msg-id="sondeLife.content.contact.fields.teamSize">Team size</span>
-              <select name="company_size" required data-error-id="contact-error-teamSize" aria-errormessage="contact-error-teamSize">
-                <option value="" disabled selected data-msg-id="sondeLife.content.contact.fields.teamSizePrompt">Select team size</option>
-                <option value="solo" data-msg-id="sondeLife.content.contact.teamSizes.0.label">Solo / individual</option>
-                <option value="2-10" data-msg-id="sondeLife.content.contact.teamSizes.1.label">2–10</option>
-                <option value="11-50" data-msg-id="sondeLife.content.contact.teamSizes.2.label">11–50</option>
-                <option value="51-100" data-msg-id="sondeLife.content.contact.teamSizes.3.label">51–100</option>
-                <option value="101-plus" data-msg-id="sondeLife.content.contact.teamSizes.4.label">101+</option>
+              <span data-msg-id="sondeLife.content.contact.fields.annualRevenue">Company annual revenue</span>
+              <select name="sonde_annual_revenue_range" required data-error-id="contact-error-annualRevenue" aria-errormessage="contact-error-annualRevenue" aria-describedby="contact-hint-annualRevenue">
+                <option value="" disabled selected data-msg-id="sondeLife.content.contact.fields.annualRevenuePrompt">Select annual revenue</option>
+                <option value="under-1m" data-msg-id="sondeLife.content.contact.annualRevenueRanges.0.label">Under $1M</option>
+                <option value="1m-5m" data-msg-id="sondeLife.content.contact.annualRevenueRanges.1.label">$1–5M</option>
+                <option value="5m-10m" data-msg-id="sondeLife.content.contact.annualRevenueRanges.2.label">$5–10M</option>
+                <option value="10m-40m" data-msg-id="sondeLife.content.contact.annualRevenueRanges.3.label">$10–40M</option>
+                <option value="40m-150m" data-msg-id="sondeLife.content.contact.annualRevenueRanges.4.label">$40–150M</option>
+                <option value="150m-plus" data-msg-id="sondeLife.content.contact.annualRevenueRanges.5.label">$150M+</option>
               </select>
             </label>
-            <span class="sl-field-error" id="contact-error-teamSize" hidden data-msg-id="sondeLife.content.contact.errors.teamSize">Select your team size.</span>
+            <p class="contact-note" id="contact-hint-annualRevenue"><span data-msg-id="sondeLife.content.contact.fields.annualRevenueHint">We ask so we can match your contract to the right pricing tier.</span> <a href="../policy/privacy/#section-4" data-msg-id="sondeLife.content.contact.fields.annualRevenuePrivacyLink">How we use your information.</a></p>
+            <span class="sl-field-error" id="contact-error-annualRevenue" hidden data-msg-id="sondeLife.content.contact.errors.annualRevenue">Select your company's annual revenue.</span>
           </span>
           <span class="sl-contact-cell contact-field-wide">
             <label class="contact-field">
@@ -1092,24 +1094,26 @@
   var errorEl = document.getElementById('contact-error');
   var turnstileErrorEl = document.getElementById('contact-turnstile-error');
   var controls = Array.prototype.slice.call(form.querySelectorAll('[data-error-id]'));
+  // A description rendered with the page, such as the revenue hint, stays linked whatever the control's validity.
+  var ownDescriptions = controls.map(function (control) { return control.getAttribute('aria-describedby') || ''; });
   var TURNSTILE_SRC = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=__sondeContactTurnstileReady';
 
   var submitting = false;
   var turnstileRequested = false;
   var widgetId = null;
 
-  // Each required control shows its own message, linked by aria-describedby, only while it is invalid.
+  // Each required control shows its own message, linked by aria-describedby ahead of any description the page
+  // rendered for it, only while it is invalid.
   function showValidity(control) {
     var message = document.getElementById(control.getAttribute('data-error-id'));
     var valid = control.checkValidity();
+    var own = ownDescriptions[controls.indexOf(control)] || '';
+    var describedBy = valid ? own : own ? message.id + ' ' + own : message.id;
     message.hidden = valid;
-    if (valid) {
-      control.removeAttribute('aria-invalid');
-      control.removeAttribute('aria-describedby');
-    } else {
-      control.setAttribute('aria-invalid', 'true');
-      control.setAttribute('aria-describedby', message.id);
-    }
+    if (valid) control.removeAttribute('aria-invalid');
+    else control.setAttribute('aria-invalid', 'true');
+    if (describedBy) control.setAttribute('aria-describedby', describedBy);
+    else control.removeAttribute('aria-describedby');
     return valid;
   }
 
@@ -1321,7 +1325,7 @@
 
 
   <script src="../assets/immutable/leaderboard.df428abc18725d52.js"></script>
-  <script src="../assets/immutable/search-dialog-bundle.b668c77a9575fe79.js" defer></script>
+  <script src="../assets/immutable/search-dialog-bundle.2fbf93c674cd80e4.js" defer></script>
   <script src="../assets/scribe-page-pdf.js?v=xm0tyf" defer></script>
 </body>
 </html>

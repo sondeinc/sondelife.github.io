@@ -46,7 +46,7 @@
   </label>
 </aside>
 <section id="summary"><h2>Summary</h2>
-<p>6/103 controls present — Coverage 5.8%.</p></section>
+<p>27/103 controls present — Coverage 26.2%.</p></section>
 <section id="families"><h2>Control families</h2>
 <section id="oscal-family-ac"><h3>AC — Access Control</h3>
 <div class="nist-control-table-region" role="region" aria-label="AC Family" tabindex="0" data-sonde-two-dimensional-scroll-region>
@@ -57,19 +57,19 @@
 <tr id="oscal-control-ac-3.8" class="status-present" data-fedramp-min="high"><td><code>AC-3.8</code></td><td>Satisfied</td><td>access-enforcement</td><td>Runtime revocation and route-level deny evidence require customer tenancy context.</td></tr>
 <tr id="oscal-control-ac-3.13" class="status-present" data-fedramp-min="high"><td><code>AC-3.13</code></td><td>Satisfied</td><td>access-enforcement</td><td></td></tr>
 <tr id="oscal-control-ac-4" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>AC-4</code></td><td>Requires customer context</td><td>—</td><td>Information-flow enforcement needs parseable allowlist or boundary enforcement evidence.</td></tr>
-<tr id="oscal-control-ac-6" class="status-absent" data-fedramp-min="moderate"><td><code>AC-6</code></td><td>Not satisfied</td><td>least-privilege</td><td></td></tr>
-<tr id="oscal-control-ac-6.1" class="status-absent" data-fedramp-min="moderate"><td><code>AC-6.1</code></td><td>Not satisfied</td><td>least-privilege</td><td>Authorized access-to-security-functions review needs role inventory and operator policy.</td></tr>
-<tr id="oscal-control-ac-6.2" class="status-absent" data-fedramp-min="moderate"><td><code>AC-6.2</code></td><td>Not satisfied</td><td>least-privilege</td><td>Non-privileged account use needs identity-provider and break-glass procedure evidence.</td></tr>
-<tr id="oscal-control-ac-6.5" class="status-absent" data-fedramp-min="high"><td><code>AC-6.5</code></td><td>Not satisfied</td><td>least-privilege</td><td>Privileged group membership is customer environment state, not source-only evidence.</td></tr>
+<tr id="oscal-control-ac-6" class="status-present" data-fedramp-min="moderate"><td><code>AC-6</code></td><td>Satisfied</td><td>least-privilege</td><td></td></tr>
+<tr id="oscal-control-ac-6.1" class="status-present" data-fedramp-min="moderate"><td><code>AC-6.1</code></td><td>Satisfied</td><td>least-privilege</td><td>Authorized access-to-security-functions review needs role inventory and operator policy.</td></tr>
+<tr id="oscal-control-ac-6.2" class="status-present" data-fedramp-min="moderate"><td><code>AC-6.2</code></td><td>Satisfied</td><td>least-privilege</td><td>Non-privileged account use needs identity-provider and break-glass procedure evidence.</td></tr>
+<tr id="oscal-control-ac-6.5" class="status-present" data-fedramp-min="high"><td><code>AC-6.5</code></td><td>Satisfied</td><td>least-privilege</td><td>Privileged group membership is customer environment state, not source-only evidence.</td></tr>
 <tr id="oscal-control-ac-6.8" class="status-requires_customer_context" data-fedramp-min="high"><td><code>AC-6.8</code></td><td>Requires customer context</td><td>—</td><td>Privileged command auditing requires source audit instrumentation plus runtime command-policy evidence; source-only audit events do not prove privileged command analysis.</td></tr>
-<tr id="oscal-control-ac-6.9" class="status-absent" data-fedramp-min="high"><td><code>AC-6.9</code></td><td>Not satisfied</td><td>least-privilege</td><td>Requires audit witness on privileged-function call sites plus least-privilege evidence.</td></tr>
-<tr id="oscal-control-ac-6.10" class="status-absent" data-fedramp-min="moderate"><td><code>AC-6.10</code></td><td>Not satisfied</td><td>least-privilege</td><td></td></tr>
+<tr id="oscal-control-ac-6.9" class="status-present" data-fedramp-min="high"><td><code>AC-6.9</code></td><td>Satisfied</td><td>least-privilege</td><td>Requires audit witness on privileged-function call sites plus least-privilege evidence.</td></tr>
+<tr id="oscal-control-ac-6.10" class="status-present" data-fedramp-min="moderate"><td><code>AC-6.10</code></td><td>Satisfied</td><td>least-privilege</td><td></td></tr>
 <tr id="oscal-control-ac-7" class="status-present" data-fedramp-min="low"><td><code>AC-7</code></td><td>Satisfied</td><td>access-enforcement</td><td></td></tr>
-<tr id="oscal-control-ac-11" class="status-absent" data-fedramp-min="moderate"><td><code>AC-11</code></td><td>Not satisfied</td><td>session-management</td><td>Session-timeout values live in deployment config; source-pattern coverage is partial.</td></tr>
-<tr id="oscal-control-ac-12" class="status-absent" data-fedramp-min="moderate"><td><code>AC-12</code></td><td>Not satisfied</td><td>session-management</td><td></td></tr>
-<tr id="oscal-control-ac-17" class="status-absent" data-fedramp-min="low"><td><code>AC-17</code></td><td>Not satisfied</td><td>transmission-encryption</td><td></td></tr>
-<tr id="oscal-control-ac-17.2" class="status-absent" data-fedramp-min="moderate"><td><code>AC-17.2</code></td><td>Not satisfied</td><td>transmission-encryption</td><td></td></tr>
-<tr id="oscal-control-ac-17.8" class="status-absent" data-fedramp-min="moderate"><td><code>AC-17.8</code></td><td>Not satisfied</td><td>transmission-encryption</td><td></td></tr>
+<tr id="oscal-control-ac-11" class="status-present" data-fedramp-min="moderate"><td><code>AC-11</code></td><td>Satisfied</td><td>session-management</td><td>Session-timeout values live in deployment config; source-pattern coverage is partial.</td></tr>
+<tr id="oscal-control-ac-12" class="status-present" data-fedramp-min="moderate"><td><code>AC-12</code></td><td>Satisfied</td><td>session-management</td><td></td></tr>
+<tr id="oscal-control-ac-17" class="status-gap" data-fedramp-min="low"><td><code>AC-17</code></td><td>Gap</td><td>transmission-encryption</td><td></td></tr>
+<tr id="oscal-control-ac-17.2" class="status-gap" data-fedramp-min="moderate"><td><code>AC-17.2</code></td><td>Gap</td><td>transmission-encryption</td><td></td></tr>
+<tr id="oscal-control-ac-17.8" class="status-gap" data-fedramp-min="moderate"><td><code>AC-17.8</code></td><td>Gap</td><td>transmission-encryption</td><td></td></tr>
 <tr id="oscal-control-ac-18" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>AC-18</code></td><td>Requires customer context</td><td>—</td><td>Wireless access restrictions require deployment and device-management evidence.</td></tr>
 </tbody></table>
 </div></section>
@@ -98,8 +98,8 @@
 <tr id="oscal-control-cm-2" class="status-requires_customer_context" data-fedramp-min="low"><td><code>CM-2</code></td><td>Requires customer context</td><td>—</td><td>Baseline configuration derives from declarative GitOps reconciliation (e.g. a Flux Kustomization pruning a committed source baseline) or otherwise needs committed manifests plus operator-approved baseline policy.</td></tr>
 <tr id="oscal-control-cm-3" class="status-requires_customer_context" data-fedramp-min="low"><td><code>CM-3</code></td><td>Requires customer context</td><td>—</td><td>Configuration change control needs VCS and approval workflow evidence.</td></tr>
 <tr id="oscal-control-cm-4" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>CM-4</code></td><td>Requires customer context</td><td>—</td><td>Impact analysis derives from blast-radius probe rather than a single validation.</td></tr>
-<tr id="oscal-control-cm-5" class="status-absent" data-fedramp-min="moderate"><td><code>CM-5</code></td><td>Not satisfied</td><td>least-privilege</td><td>Access restrictions for change need repository permissions and deployment policy evidence.</td></tr>
-<tr id="oscal-control-cm-6" class="status-partial" data-fedramp-min="low"><td><code>CM-6</code></td><td>Partially satisfied</td><td>configuration-defaults-safety</td><td></td></tr>
+<tr id="oscal-control-cm-5" class="status-present" data-fedramp-min="moderate"><td><code>CM-5</code></td><td>Satisfied</td><td>least-privilege</td><td>Access restrictions for change need repository permissions and deployment policy evidence.</td></tr>
+<tr id="oscal-control-cm-6" class="status-present" data-fedramp-min="low"><td><code>CM-6</code></td><td>Satisfied</td><td>configuration-defaults-safety</td><td></td></tr>
 <tr id="oscal-control-cm-6.1" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>CM-6.1</code></td><td>Requires customer context</td><td>—</td><td>Automated configuration enforcement counts only a Kubernetes Namespace whose metadata.labels set pod-security.kubernetes.io/enforce to an enforcing Pod Security Admission level (restricted or baseline); audit/warn-only labels, the privileged no-op level, and Helm values without a Namespace kind remain customer deployment evidence.</td></tr>
 <tr id="oscal-control-cm-7" class="status-absent" data-fedramp-min="low"><td><code>CM-7</code></td><td>Not satisfied</td><td>least-functionality</td><td></td></tr>
 <tr id="oscal-control-cm-7.1" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>CM-7.1</code></td><td>Requires customer context</td><td>—</td><td>Periodic review of allowed functions requires operator review cadence evidence.</td></tr>
@@ -115,21 +115,21 @@
 <div class="nist-control-table-region" role="region" aria-label="IA Family" tabindex="0" data-sonde-two-dimensional-scroll-region>
 <table><thead><tr><th>Control</th><th>Status</th><th>Validation</th><th>Rationale</th></tr></thead>
 <tbody>
-<tr id="oscal-control-ia-2" class="status-absent" data-fedramp-min="low"><td><code>IA-2</code></td><td>Not satisfied</td><td>auth-required</td><td></td></tr>
-<tr id="oscal-control-ia-2.1" class="status-absent" data-fedramp-min="moderate"><td><code>IA-2.1</code></td><td>Not satisfied</td><td>mfa-required</td><td>Multifactor authentication for privileged accounts requires IdP configuration evidence.</td></tr>
-<tr id="oscal-control-ia-2.2" class="status-absent" data-fedramp-min="moderate"><td><code>IA-2.2</code></td><td>Not satisfied</td><td>mfa-required</td><td>Multifactor authentication for non-privileged accounts requires IdP configuration evidence.</td></tr>
-<tr id="oscal-control-ia-2.6" class="status-absent" data-fedramp-min="moderate"><td><code>IA-2.6</code></td><td>Not satisfied</td><td>auth-required</td><td>Network access to privileged accounts requires runtime access-policy evidence.</td></tr>
-<tr id="oscal-control-ia-2.8" class="status-absent" data-fedramp-min="moderate"><td><code>IA-2.8</code></td><td>Not satisfied</td><td>auth-required</td><td>Replay-resistant authentication needs protocol and IdP configuration evidence.</td></tr>
-<tr id="oscal-control-ia-5" class="status-absent" data-fedramp-min="low"><td><code>IA-5</code></td><td>Not satisfied</td><td>credential-storage-safety</td><td></td></tr>
+<tr id="oscal-control-ia-2" class="status-present" data-fedramp-min="low"><td><code>IA-2</code></td><td>Satisfied</td><td>auth-required</td><td></td></tr>
+<tr id="oscal-control-ia-2.1" class="status-present" data-fedramp-min="moderate"><td><code>IA-2.1</code></td><td>Satisfied</td><td>mfa-required</td><td>Multifactor authentication for privileged accounts requires IdP configuration evidence.</td></tr>
+<tr id="oscal-control-ia-2.2" class="status-present" data-fedramp-min="moderate"><td><code>IA-2.2</code></td><td>Satisfied</td><td>mfa-required</td><td>Multifactor authentication for non-privileged accounts requires IdP configuration evidence.</td></tr>
+<tr id="oscal-control-ia-2.6" class="status-present" data-fedramp-min="moderate"><td><code>IA-2.6</code></td><td>Satisfied</td><td>auth-required</td><td>Network access to privileged accounts requires runtime access-policy evidence.</td></tr>
+<tr id="oscal-control-ia-2.8" class="status-present" data-fedramp-min="moderate"><td><code>IA-2.8</code></td><td>Satisfied</td><td>auth-required</td><td>Replay-resistant authentication needs protocol and IdP configuration evidence.</td></tr>
+<tr id="oscal-control-ia-5" class="status-present" data-fedramp-min="low"><td><code>IA-5</code></td><td>Satisfied</td><td>credential-storage-safety</td><td></td></tr>
 <tr id="oscal-control-ia-5.1" class="status-absent" data-fedramp-min="low"><td><code>IA-5.1</code></td><td>Not satisfied</td><td>password-strength</td><td></td></tr>
 <tr id="oscal-control-ia-5.2" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>IA-5.2</code></td><td>Requires customer context</td><td>—</td><td>Public-key authentication requires certificate lifecycle and key-store evidence.</td></tr>
 <tr id="oscal-control-ia-5.4" class="status-absent" data-fedramp-min="moderate"><td><code>IA-5.4</code></td><td>Not satisfied</td><td>password-strength</td><td>Automated password management support combines password policy with IdP evidence.</td></tr>
-<tr id="oscal-control-ia-5.6" class="status-absent" data-fedramp-min="moderate"><td><code>IA-5.6</code></td><td>Not satisfied</td><td>credential-storage-safety</td><td></td></tr>
-<tr id="oscal-control-ia-5.7" class="status-absent" data-fedramp-min="low"><td><code>IA-5.7</code></td><td>Not satisfied</td><td>credential-storage-safety</td><td></td></tr>
+<tr id="oscal-control-ia-5.6" class="status-present" data-fedramp-min="moderate"><td><code>IA-5.6</code></td><td>Satisfied</td><td>credential-storage-safety</td><td></td></tr>
+<tr id="oscal-control-ia-5.7" class="status-present" data-fedramp-min="low"><td><code>IA-5.7</code></td><td>Satisfied</td><td>credential-storage-safety</td><td></td></tr>
 <tr id="oscal-control-ia-5.13" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>IA-5.13</code></td><td>Requires customer context</td><td>—</td><td>Password managers require customer endpoint and secret-management policy evidence.</td></tr>
-<tr id="oscal-control-ia-6" class="status-absent" data-fedramp-min="low"><td><code>IA-6</code></td><td>Not satisfied</td><td>auth-required</td><td></td></tr>
+<tr id="oscal-control-ia-6" class="status-present" data-fedramp-min="low"><td><code>IA-6</code></td><td>Satisfied</td><td>auth-required</td><td></td></tr>
 <tr id="oscal-control-ia-7" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>IA-7</code></td><td>Requires customer context</td><td>—</td><td>Cryptographic module authentication requires module inventory and FIPS evidence.</td></tr>
-<tr id="oscal-control-ia-8" class="status-absent" data-fedramp-min="low"><td><code>IA-8</code></td><td>Not satisfied</td><td>auth-required</td><td>Non-organizational user identification needs tenant and federation-policy evidence.</td></tr>
+<tr id="oscal-control-ia-8" class="status-present" data-fedramp-min="low"><td><code>IA-8</code></td><td>Satisfied</td><td>auth-required</td><td>Non-organizational user identification needs tenant and federation-policy evidence.</td></tr>
 </tbody></table>
 </div></section>
 <section id="oscal-family-sc"><h3>SC — System and Communications Protection</h3>
@@ -141,13 +141,13 @@
 <tr id="oscal-control-sc-4" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>SC-4</code></td><td>Requires customer context</td><td>—</td><td>Information in shared system resources requires runtime isolation evidence.</td></tr>
 <tr id="oscal-control-sc-5" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>SC-5</code></td><td>Requires customer context</td><td>—</td><td>Denial-of-service protection requires perimeter and capacity evidence.</td></tr>
 <tr id="oscal-control-sc-7" class="status-requires_customer_context" data-fedramp-min="low"><td><code>SC-7</code></td><td>Requires customer context</td><td>—</td><td>Boundary protection requires network architecture and ingress policy evidence.</td></tr>
-<tr id="oscal-control-sc-8" class="status-absent" data-fedramp-min="moderate"><td><code>SC-8</code></td><td>Not satisfied</td><td>transmission-encryption</td><td></td></tr>
-<tr id="oscal-control-sc-8.1" class="status-absent" data-fedramp-min="moderate"><td><code>SC-8.1</code></td><td>Not satisfied</td><td>transmission-encryption</td><td></td></tr>
+<tr id="oscal-control-sc-8" class="status-gap" data-fedramp-min="moderate"><td><code>SC-8</code></td><td>Gap</td><td>transmission-encryption</td><td></td></tr>
+<tr id="oscal-control-sc-8.1" class="status-gap" data-fedramp-min="moderate"><td><code>SC-8.1</code></td><td>Gap</td><td>transmission-encryption</td><td></td></tr>
 <tr id="oscal-control-sc-12" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>SC-12</code></td><td>Requires customer context</td><td>—</td><td>Cryptographic key establishment needs key-management lifecycle evidence.</td></tr>
-<tr id="oscal-control-sc-13" class="status-absent" data-fedramp-min="low"><td><code>SC-13</code></td><td>Not satisfied</td><td>cryptographic-strength</td><td></td></tr>
+<tr id="oscal-control-sc-13" class="status-gap" data-fedramp-min="low"><td><code>SC-13</code></td><td>Gap</td><td>cryptographic-strength</td><td></td></tr>
 <tr id="oscal-control-sc-13.1" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>SC-13.1</code></td><td>Requires customer context</td><td>—</td><td>FIPS-validated cryptography needs module inventory and validation evidence.</td></tr>
 <tr id="oscal-control-sc-17" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>SC-17</code></td><td>Requires customer context</td><td>—</td><td>Public key infrastructure certificates count only declarative cert-manager source of truth: a Certificate resource with an issuerRef, a managed secretName, and a subject identity (commonName/dnsNames/uris/ipAddresses), or an Issuer/ClusterIssuer with a configured backend (selfSigned/ca/acme/vault/venafi). Trust-anchor approval, CA accreditation, and approved-service-provider facts remain customer/policy evidence.</td></tr>
-<tr id="oscal-control-sc-23" class="status-absent" data-fedramp-min="moderate"><td><code>SC-23</code></td><td>Not satisfied</td><td>session-management</td><td></td></tr>
+<tr id="oscal-control-sc-23" class="status-present" data-fedramp-min="moderate"><td><code>SC-23</code></td><td>Satisfied</td><td>session-management</td><td></td></tr>
 <tr id="oscal-control-sc-28" class="status-absent" data-fedramp-min="moderate"><td><code>SC-28</code></td><td>Not satisfied</td><td>data-at-rest-encryption</td><td></td></tr>
 <tr id="oscal-control-sc-28.1" class="status-absent" data-fedramp-min="moderate"><td><code>SC-28.1</code></td><td>Not satisfied</td><td>data-at-rest-encryption</td><td></td></tr>
 <tr id="oscal-control-sc-39" class="status-requires_customer_context" data-fedramp-min="moderate"><td><code>SC-39</code></td><td>Requires customer context</td><td>—</td><td>Process isolation counts only fully hardened workload securityContext source evidence (runAsNonRoot, allowPrivilegeEscalation:false, readOnlyRootFilesystem, dropped ALL capabilities, and a seccomp profile); broader runtime-sandbox posture remains customer deployment evidence.</td></tr>

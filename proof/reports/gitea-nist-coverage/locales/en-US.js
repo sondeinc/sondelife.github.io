@@ -876,7 +876,7 @@ window.__SCRIBE_LOCALES__["en-US"] = {
     "scribe.report.nistCoverage.metric.sondeScore.body": {
       "fallback": false,
       "reviewed": true,
-      "text": "<strong>58</strong> / 1000 (6/103 controls satisfied)"
+      "text": "<strong>262</strong> / 1000 (27/103 controls satisfied)"
     },
     "scribe.report.nistCoverage.overview.body": {
       "fallback": false,
@@ -886,7 +886,7 @@ window.__SCRIBE_LOCALES__["en-US"] = {
     "scribe.report.nistCoverage.overview.issue.body": {
       "fallback": false,
       "reviewed": true,
-      "text": "6 controls are satisfied, 41 are unsatisfied, and 55 require customer context instead of being mislabeled as SSP evidence."
+      "text": "27 controls are satisfied, 21 are unsatisfied, and 55 require customer context instead of being mislabeled as SSP evidence."
     },
     "scribe.report.nistCoverage.overview.issue.label": {
       "fallback": false,

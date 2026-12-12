@@ -139,7 +139,7 @@ window.__SCRIBE_VISUALIZATIONS__ = [
           }
         },
         "unit": "present controls",
-        "value": "5/19"
+        "value": "13/19"
       },
       {
         "label": "AU Audit and Accountability",
@@ -201,7 +201,7 @@ window.__SCRIBE_VISUALIZATIONS__ = [
           }
         },
         "unit": "present controls",
-        "value": "0/14"
+        "value": "2/14"
       },
       {
         "label": "IA Identification and Authentication",
@@ -232,7 +232,7 @@ window.__SCRIBE_VISUALIZATIONS__ = [
           }
         },
         "unit": "present controls",
-        "value": "0/15"
+        "value": "10/15"
       },
       {
         "label": "SC System and Communications Protection",
@@ -263,7 +263,7 @@ window.__SCRIBE_VISUALIZATIONS__ = [
           }
         },
         "unit": "present controls",
-        "value": "0/15"
+        "value": "1/15"
       },
       {
         "label": "SI System and Information Integrity",

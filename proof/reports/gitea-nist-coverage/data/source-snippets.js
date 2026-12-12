@@ -2,7 +2,7 @@ window.__SCRIBE_SOURCE_SNIPPETS__ = [
   {
     "anchorId": "source-nist-coverage-rollup",
     "body": {
-      "code": "NIST/FedRAMP coverage summary\nTotal control families: 9\nTotal controls accounted: 103\nSatisfied controls: 6\nCustomer-context controls: 55\nUnsatisfied controls: 41\nCoverage ratio: 5.8%\nRaw rollup JSON download: data/nist-rollup.json\nOSCAL Assessment Results download: exports/nist-coverage.oscal-assessment-results.json\nFamily summary:\n- AC Access Control: 5/19 satisfied, 3 customer-context, 11 unsatisfied\n- AU Audit and Accountability: 0/12 satisfied, 7 customer-context, 5 unsatisfied\n- CM Configuration Management: 0/14 satisfied, 11 customer-context, 2 unsatisfied\n- IA Identification and Authentication: 0/15 satisfied, 3 customer-context, 12 unsatisfied\n- SC System and Communications Protection: 0/15 satisfied, 9 customer-context, 6 unsatisfied\n- SI System and Information Integrity: 1/14 satisfied, 9 customer-context, 4 unsatisfied\n- RA Risk Assessment: 0/4 satisfied, 3 customer-context, 1 unsatisfied\n- SA System and Services Acquisition: 0/6 satisfied, 6 customer-context, 0 unsatisfied\n- PT PII Processing and Transparency: 0/4 satisfied, 4 customer-context, 0 unsatisfied",
+      "code": "NIST/FedRAMP coverage summary\nTotal control families: 9\nTotal controls accounted: 103\nSatisfied controls: 27\nCustomer-context controls: 55\nUnsatisfied controls: 21\nCoverage ratio: 26.2%\nRaw rollup JSON download: data/nist-rollup.json\nOSCAL Assessment Results download: exports/nist-coverage.oscal-assessment-results.json\nFamily summary:\n- AC Access Control: 13/19 satisfied, 3 customer-context, 3 unsatisfied\n- AU Audit and Accountability: 0/12 satisfied, 7 customer-context, 5 unsatisfied\n- CM Configuration Management: 2/14 satisfied, 11 customer-context, 1 unsatisfied\n- IA Identification and Authentication: 10/15 satisfied, 3 customer-context, 2 unsatisfied\n- SC System and Communications Protection: 1/15 satisfied, 9 customer-context, 5 unsatisfied\n- SI System and Information Integrity: 1/14 satisfied, 9 customer-context, 4 unsatisfied\n- RA Risk Assessment: 0/4 satisfied, 3 customer-context, 1 unsatisfied\n- SA System and Services Acquisition: 0/6 satisfied, 6 customer-context, 0 unsatisfied\n- PT PII Processing and Transparency: 0/4 satisfied, 4 customer-context, 0 unsatisfied",
       "kind": "snippet"
     },
     "endLine": 19,
@@ -36,12 +36,12 @@ window.__SCRIBE_SOURCE_SNIPPETS__ = [
     "snippetId": "source-nist-coverage-rollup",
     "sourcePath": "data/nist-rollup-summary.txt",
     "startLine": 1,
-    "verifiedSourceHash": "sha256:0a6e3d35b9f6fad3c0816d1b49412fa2928128923d4c59cd84ecf0d8d41ccd8f"
+    "verifiedSourceHash": "sha256:1696cb8b810d6348605e2312511d51c4682a4362c8e3e054f71aa0d68668d4e7"
   },
   {
     "anchorId": "source-nist-coverage-family-ac",
     "body": {
-      "code": "NIST family AC: Access Control\nTotal controls: 19\nSatisfied controls: 5\nCustomer-context controls: 3\nUnsatisfied controls: 11\nValidation-resolved controls: 10\nEvidence-tier controls: 9\nDeferred-elsewhere controls: 0\nRepresentative controls: ac-3:present, ac-3.7:present, ac-3.8:present, ac-3.13:present, ac-4:requires-customer-context, ac-6:absent, ac-6.1:absent, ac-6.2:absent, ac-6.5:absent, ac-6.8:requires-customer-context\nRaw rollup JSON download: data/nist-rollup.json",
+      "code": "NIST family AC: Access Control\nTotal controls: 19\nSatisfied controls: 13\nCustomer-context controls: 3\nUnsatisfied controls: 3\nValidation-resolved controls: 10\nEvidence-tier controls: 9\nDeferred-elsewhere controls: 0\nRepresentative controls: ac-3:present, ac-3.7:present, ac-3.8:present, ac-3.13:present, ac-4:requires-customer-context, ac-6:present, ac-6.1:present, ac-6.2:present, ac-6.5:present, ac-6.8:requires-customer-context\nRaw rollup JSON download: data/nist-rollup.json",
       "kind": "snippet"
     },
     "endLine": 10,
@@ -75,7 +75,7 @@ window.__SCRIBE_SOURCE_SNIPPETS__ = [
     "snippetId": "source-nist-coverage-family-ac",
     "sourcePath": "data/nist-coverage-family-ac-summary.txt",
     "startLine": 1,
-    "verifiedSourceHash": "sha256:3dc7b4cbd43b1a29452a9cb60cd7fc4d696211a7aa16bad7c7b7dc23a041f0b8"
+    "verifiedSourceHash": "sha256:e3bfefc73a4335d2c41efe237555249decd29099168002ae29408f897e79be75"
   },
   {
     "anchorId": "source-nist-coverage-family-au",
@@ -119,7 +119,7 @@ window.__SCRIBE_SOURCE_SNIPPETS__ = [
   {
     "anchorId": "source-nist-coverage-family-cm",
     "body": {
-      "code": "NIST family CM: Configuration Management\nTotal controls: 14\nSatisfied controls: 0\nCustomer-context controls: 11\nUnsatisfied controls: 2\nValidation-resolved controls: 2\nEvidence-tier controls: 12\nDeferred-elsewhere controls: 0\nRepresentative controls: cm-2:requires-customer-context, cm-3:requires-customer-context, cm-4:requires-customer-context, cm-5:absent, cm-6:partial, cm-6.1:requires-customer-context, cm-7:absent, cm-7.1:requires-customer-context, cm-7.2:requires-customer-context, cm-7.4:requires-customer-context\nRaw rollup JSON download: data/nist-rollup.json",
+      "code": "NIST family CM: Configuration Management\nTotal controls: 14\nSatisfied controls: 2\nCustomer-context controls: 11\nUnsatisfied controls: 1\nValidation-resolved controls: 2\nEvidence-tier controls: 12\nDeferred-elsewhere controls: 0\nRepresentative controls: cm-2:requires-customer-context, cm-3:requires-customer-context, cm-4:requires-customer-context, cm-5:present, cm-6:present, cm-6.1:requires-customer-context, cm-7:absent, cm-7.1:requires-customer-context, cm-7.2:requires-customer-context, cm-7.4:requires-customer-context\nRaw rollup JSON download: data/nist-rollup.json",
       "kind": "snippet"
     },
     "endLine": 10,
@@ -153,12 +153,12 @@ window.__SCRIBE_SOURCE_SNIPPETS__ = [
     "snippetId": "source-nist-coverage-family-cm",
     "sourcePath": "data/nist-coverage-family-cm-summary.txt",
     "startLine": 1,
-    "verifiedSourceHash": "sha256:e745230d24e5bcc8824e6f7f432f87246670c3f295cf144a57fbae57c024897f"
+    "verifiedSourceHash": "sha256:112a61bb46dfae01e1d2d48f3aa7091ad0225314365a9274699dcc6eee79470a"
   },
   {
     "anchorId": "source-nist-coverage-family-ia",
     "body": {
-      "code": "NIST family IA: Identification and Authentication\nTotal controls: 15\nSatisfied controls: 0\nCustomer-context controls: 3\nUnsatisfied controls: 12\nValidation-resolved controls: 6\nEvidence-tier controls: 9\nDeferred-elsewhere controls: 0\nRepresentative controls: ia-2:absent, ia-2.1:absent, ia-2.2:absent, ia-2.6:absent, ia-2.8:absent, ia-5:absent, ia-5.1:absent, ia-5.2:requires-customer-context, ia-5.4:absent, ia-5.6:absent\nRaw rollup JSON download: data/nist-rollup.json",
+      "code": "NIST family IA: Identification and Authentication\nTotal controls: 15\nSatisfied controls: 10\nCustomer-context controls: 3\nUnsatisfied controls: 2\nValidation-resolved controls: 6\nEvidence-tier controls: 9\nDeferred-elsewhere controls: 0\nRepresentative controls: ia-2:present, ia-2.1:present, ia-2.2:present, ia-2.6:present, ia-2.8:present, ia-5:present, ia-5.1:absent, ia-5.2:requires-customer-context, ia-5.4:absent, ia-5.6:present\nRaw rollup JSON download: data/nist-rollup.json",
       "kind": "snippet"
     },
     "endLine": 10,
@@ -192,12 +192,12 @@ window.__SCRIBE_SOURCE_SNIPPETS__ = [
     "snippetId": "source-nist-coverage-family-ia",
     "sourcePath": "data/nist-coverage-family-ia-summary.txt",
     "startLine": 1,
-    "verifiedSourceHash": "sha256:964b92cc7e2ac07f26f2cd8abbc33459bf1b06c9d5ddf555c03664ce37cc1274"
+    "verifiedSourceHash": "sha256:77426e6557a55e50613f24991410f2d66269abceb49d8c443f9b7d729b370b09"
   },
   {
     "anchorId": "source-nist-coverage-family-sc",
     "body": {
-      "code": "NIST family SC: System and Communications Protection\nTotal controls: 15\nSatisfied controls: 0\nCustomer-context controls: 9\nUnsatisfied controls: 6\nValidation-resolved controls: 6\nEvidence-tier controls: 9\nDeferred-elsewhere controls: 0\nRepresentative controls: sc-2:requires-customer-context, sc-3:requires-customer-context, sc-4:requires-customer-context, sc-5:requires-customer-context, sc-7:requires-customer-context, sc-8:absent, sc-8.1:absent, sc-12:requires-customer-context, sc-13:absent, sc-13.1:requires-customer-context\nRaw rollup JSON download: data/nist-rollup.json",
+      "code": "NIST family SC: System and Communications Protection\nTotal controls: 15\nSatisfied controls: 1\nCustomer-context controls: 9\nUnsatisfied controls: 5\nValidation-resolved controls: 6\nEvidence-tier controls: 9\nDeferred-elsewhere controls: 0\nRepresentative controls: sc-2:requires-customer-context, sc-3:requires-customer-context, sc-4:requires-customer-context, sc-5:requires-customer-context, sc-7:requires-customer-context, sc-8:gap, sc-8.1:gap, sc-12:requires-customer-context, sc-13:gap, sc-13.1:requires-customer-context\nRaw rollup JSON download: data/nist-rollup.json",
       "kind": "snippet"
     },
     "endLine": 10,
@@ -231,7 +231,7 @@ window.__SCRIBE_SOURCE_SNIPPETS__ = [
     "snippetId": "source-nist-coverage-family-sc",
     "sourcePath": "data/nist-coverage-family-sc-summary.txt",
     "startLine": 1,
-    "verifiedSourceHash": "sha256:d14ca2cd8116644a60e9c495e3f1ffd1cb8ed3afdf3b1f444ba911e320129017"
+    "verifiedSourceHash": "sha256:82be3f1699aad7545541170f2b40baabca46019c10040f239c0e57376c6b91c6"
   },
   {
     "anchorId": "source-nist-coverage-family-si",

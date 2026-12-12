@@ -9,10 +9,10 @@
       "sha256": "sha256:7a0e5b60dce3eafaa57cdd713830dde9da56c61a6226bbaafcada11b426f4d42"
     },
     {
-      "bytes": 12792,
-      "path": "assets/immutable/navigation-rail.383c60fe9d907824.js",
+      "bytes": 12947,
+      "path": "assets/immutable/navigation-rail.b1782bf2a2c32512.js",
       "role": "asset",
-      "sha256": "sha256:383c60fe9d907824c9789a8f6451974041c45677927d869c3eab90f29d44c6cb"
+      "sha256": "sha256:b1782bf2a2c32512fa44148dd717fcff1b74ebda132350dcb614a2c36902a701"
     },
     {
       "bytes": 2142,
@@ -21,10 +21,10 @@
       "sha256": "sha256:8de0f91487c32afd293571e46f55be956a02e29c353a0d08897bc1cb37885f75"
     },
     {
-      "bytes": 69895,
-      "path": "assets/immutable/search-dialog-bundle.b668c77a9575fe79.js",
+      "bytes": 70617,
+      "path": "assets/immutable/search-dialog-bundle.2fbf93c674cd80e4.js",
       "role": "asset",
-      "sha256": "sha256:b668c77a9575fe79af09713ac10d0376ce568919af39affeb577b7c442cc8e88"
+      "sha256": "sha256:2fbf93c674cd80e4ac8de7c58f44c71d952a55e9d5e7a71b4c1562ef07bb8ff2"
     },
     {
       "bytes": 17696,
@@ -33,28 +33,28 @@
       "sha256": "sha256:452cd0766e61a7647afb16112c6f3b0dd84aee9879b2c007f3dddf33d8ce5d81"
     },
     {
-      "bytes": 590574,
-      "path": "assets/immutable/theme-daylight.a3fd27c9ac932670.css",
+      "bytes": 599799,
+      "path": "assets/immutable/theme-daylight.006dd3f1fc83e3e9.css",
       "role": "theme",
-      "sha256": "sha256:a3fd27c9ac932670fdf42a1079f4e6c815bbdfaaa7c9134221a66b6d0b3ebc2d"
+      "sha256": "sha256:006dd3f1fc83e3e92e8d59485143f6cb211005c099c7d83a645039a3402e26cf"
     },
     {
-      "bytes": 582952,
-      "path": "assets/immutable/theme-high-contrast.4ff79888a5ca76eb.css",
+      "bytes": 590020,
+      "path": "assets/immutable/theme-high-contrast.a9f6a4605629a856.css",
       "role": "theme",
-      "sha256": "sha256:4ff79888a5ca76eb5216c8b4be67eb26932d415fe42786ac80ce75e8329ccbe5"
+      "sha256": "sha256:a9f6a4605629a8561c57bb2de5dad72613b28e2f7db05e1a4db6f390197dfd9f"
     },
     {
-      "bytes": 582158,
-      "path": "assets/immutable/theme-infrared.fe2f630c7fe0671c.css",
+      "bytes": 589226,
+      "path": "assets/immutable/theme-infrared.57bbe0f49b69a9ad.css",
       "role": "theme",
-      "sha256": "sha256:fe2f630c7fe0671c10aca3f816f5a4878108e5f42bc16124c824bf6cd3d5048c"
+      "sha256": "sha256:57bbe0f49b69a9add4e90b40773e127052edfb85d0f88e86b6f2c5750872eece"
     },
     {
-      "bytes": 582285,
-      "path": "assets/immutable/theme-ultraviolet.6b69db45628fc2b8.css",
+      "bytes": 589353,
+      "path": "assets/immutable/theme-ultraviolet.23047cf6ffc942af.css",
       "role": "theme",
-      "sha256": "sha256:6b69db45628fc2b8ef19317c7c6f74d579cd665260e76bec69b6a93cb6ad8ded"
+      "sha256": "sha256:23047cf6ffc942af7b782b257fc175a82b472b523c2ed8748807315e685c66c2"
     },
     {
       "bytes": 32216,
@@ -63,10 +63,10 @@
       "sha256": "sha256:51cc45ef99a1a83ff0baa6953621f3449894f1e115a38be10b395228d2eb2ff7"
     },
     {
-      "bytes": 3073700,
+      "bytes": 1422835,
       "path": "assets/report-export-bundle.js",
       "role": "asset",
-      "sha256": "sha256:ee3ba43a1f4345a2d0870dbe932e117f219821a5fa8719760ca62260ee7f0e47"
+      "sha256": "sha256:919a2061ccb016ef3cfd58e5722ae443cc3f84a14c52445253101660f00f5d64"
     },
     {
       "bytes": 503181,
@@ -75,10 +75,10 @@
       "sha256": "sha256:f44e35a6d5106d819c3415fd38591de04d3834343c14e50a562b84257e204692"
     },
     {
-      "bytes": 214950,
+      "bytes": 215015,
       "path": "boot/file-direct.js",
       "role": "runtime-script",
-      "sha256": "sha256:9dd200d50e18b11835d9fc89040b3f162505b8280816a37c74813f3153034135"
+      "sha256": "sha256:d6de0930b0313ef26f507d71f0948d51d1224f69f784e5aa0b2e9d588f36153e"
     },
     {
       "bytes": 53441,
@@ -108,7 +108,7 @@
       "bytes": 449408,
       "path": "data/manifest.js",
       "role": "runtime-data",
-      "sha256": "sha256:8c400c46e2d7e1c19a38d02a8a43e6d48b684555004a502ac4ec94d0ba782ee9"
+      "sha256": "sha256:52980c3113bfe8dd420e2848029f1f7cc035b78cee115181c7849bc6063b09c1"
     },
     {
       "bytes": 3935,
@@ -324,7 +324,7 @@
       "bytes": 136896,
       "path": "exports/report/index.html",
       "role": "page",
-      "sha256": "sha256:c9c39956566e2c499af797c2a2f254daebd4001ad0a15e27a4de892ee87c4419"
+      "sha256": "sha256:074234159ae2b28245558edc63c7897809d406cf07be64375fa145c5aceb5b0b"
     },
     {
       "bytes": 1759,
@@ -342,73 +342,73 @@
       "bytes": 78689,
       "path": "findings/finding-1-runtime-scan-found-symbolic-accessible-name/index.html",
       "role": "page",
-      "sha256": "sha256:9d384dadbed45b9c7d0e23f8888e2a4a087655e094a7ea7986770d06af63fc40"
+      "sha256": "sha256:1e58bb0a1b343600584984d2907e111b6433d27618663e4b4a6a07dcc0547e37"
     },
     {
       "bytes": 76946,
       "path": "findings/finding-10-element-has-positive-tabindex-focus-order/index.html",
       "role": "page",
-      "sha256": "sha256:d28164ce3f9a746e8a822b3afd300e2c216984e9aaba5cd0ca3a17df12ebf753"
+      "sha256": "sha256:633fc9e2524e3bfb12578ee2bf9a21fe6a62c0d6d1b89ac636ec99412451aa6e"
     },
     {
       "bytes": 78682,
       "path": "findings/finding-2-runtime-scan-found-symbolic-accessible-name/index.html",
       "role": "page",
-      "sha256": "sha256:b79a68bd0f05a6c3b7bcbfb1ead4eaa0a509f896d5e868e79347b8f67ddfb75a"
+      "sha256": "sha256:e42993ed09289b0d7d91c932af8e730715ace81f12b15c5ebd60297c26c61f1c"
     },
     {
       "bytes": 80909,
       "path": "findings/finding-4-filter-control-target-is-below-android-minimum/index.html",
       "role": "page",
-      "sha256": "sha256:d730af97e73fbb976a5588103540f3baab00811a1cd6047de57df756acd15f7c"
+      "sha256": "sha256:199e2c8039fa0d1ec56f35b2ef0c2a411e805f2131704aea33a64f87d6429a48"
     },
     {
       "bytes": 79476,
       "path": "findings/finding-5-finding-group-heading-can-truncate-under-ios-dynamic-type/index.html",
       "role": "page",
-      "sha256": "sha256:ce6590e68e1b58e2777597b489ca27e1ccad6c1067fd430276d72512aa6d970b"
+      "sha256": "sha256:c20aef7f399d65ec006364d4ce87a8d3bb08d469b83a9a79eb746af8dc9da14d"
     },
     {
       "bytes": 78809,
       "path": "findings/finding-6-mobile-brand-consistency-gap-color-drift/index.html",
       "role": "page",
-      "sha256": "sha256:b77facb819ec55f076f6196b8f59ddd4f969552937c2b2c86a05d1155d67126f"
+      "sha256": "sha256:fc470fdbf8c70ccbebb40afc2d1a891b19a955a35321b47bec16f5bcbf51193e"
     },
     {
       "bytes": 80031,
       "path": "findings/finding-7-objective-c-uikit-image-is-missing-an-accessible-name/index.html",
       "role": "page",
-      "sha256": "sha256:751d40cc8759dfd3d34df9c683f594e474e67f95b3781db16b21b4e26160d543"
+      "sha256": "sha256:d0bffd2631f689ea671de0a9250f7b0b530a566b77b8778c46e62bca711a3407"
     },
     {
       "bytes": 77400,
       "path": "findings/finding-8-hardcoded-english-accessibility-label/index.html",
       "role": "page",
-      "sha256": "sha256:901ac1bebf4e1901524c4a20d2c52a8b8402963c8897c0f97e80307d92805cdd"
+      "sha256": "sha256:b64f5939e04da65268e8a8c6109d47f209f65f3495c5825c6b1e91f529f6c748"
     },
     {
       "bytes": 76482,
       "path": "findings/finding-9-image-element-is-missing-the-alt-attribute/index.html",
       "role": "page",
-      "sha256": "sha256:5f46a7405636522da54bcd5068c965c0ec8ee6a21fd51ad5b3fb4fe09745295b"
+      "sha256": "sha256:812ade74bf63d8637e1fc75fb9850d2a0c0ea57b73bd77ef7b0f5361e9377075"
     },
     {
       "bytes": 78727,
       "path": "findings/finding-missing-alt/index.html",
       "role": "page",
-      "sha256": "sha256:73ad411f1527b9a8ac91cdbb8fb2f49c78d3f363fd2b2e47f7f83946b6daf70b"
+      "sha256": "sha256:3d3af786a89e1fb8aeb0a546a90934432c2067f80a5bd27f944cf9f29dc3d105"
     },
     {
       "bytes": 69255,
       "path": "fix-plans/finding-missing-alt/index.html",
       "role": "page",
-      "sha256": "sha256:c753d922e1e2fdbf1dc95da5550837cb04d338c70b76881ad1591c874f0483fb"
+      "sha256": "sha256:8660a85596a440e465261039d22857177a6047feb743c4de769366abcf228f3a"
     },
     {
-      "bytes": 238790,
+      "bytes": 239598,
       "path": "index.html",
       "role": "page",
-      "sha256": "sha256:073de0a61cd7a2aaa3650686c796f1e09f7e9a5c83d6ece7936f4d5097de7497"
+      "sha256": "sha256:ce59897328a4820f043e7344125c58a30261602bca14d5a3431f75a0bc64c291"
     },
     {
       "bytes": 28994,
@@ -558,13 +558,13 @@
       "bytes": 68405,
       "path": "references/index.html",
       "role": "page",
-      "sha256": "sha256:46c079cad067163ceab1299f580ca309da4f1c08e03a672f9e95db69ed56928f"
+      "sha256": "sha256:d5ce44f118cf6a69b95938f705f49b0993b05588d341e396ddcbba78b42629af"
     },
     {
       "bytes": 449377,
       "path": "scribe-runtime.manifest.json",
       "role": "runtime-manifest",
-      "sha256": "sha256:34ccb2a88e8b5ece2fbdb3cd91921b7a30ad78e9ca625daca5ec1be20f6819cf"
+      "sha256": "sha256:9d25964771923bc96a276742d70b7c50e5a27b4e0f82d6d0c5586ebf7865f7ed"
     },
     {
       "bytes": 316,

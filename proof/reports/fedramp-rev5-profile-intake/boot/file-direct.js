@@ -3929,6 +3929,7 @@ function createReportContentCache(capacityBytes, load) {
     if (rendered) rendered.hidden = sourceVisible;
     source.hidden = !sourceVisible;
     artifact.setAttribute('data-scribe-artifact-source-visible', String(sourceVisible));
+    toggle.setAttribute('aria-expanded', String(sourceVisible));
     var label = sourceVisible
       ? toggle.getAttribute('data-rendered-label') || 'View diagram'
       : toggle.getAttribute('data-source-label') || 'View source';
