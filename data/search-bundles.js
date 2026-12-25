@@ -1,5 +1,5 @@
 globalThis["__sondeSearchBundles"] = {
-  "document.en-US": "immutable/search-index.en-US.068518189c3e2207.js",
+  "document.en-US": "immutable/search-index.en-US.b01efd06c2717ae8.js",
   "helm.ar-SA": "immutable/helm-index.ar-SA.c2369d7758db6a93.js",
   "helm.cy-GB": "immutable/helm-index.cy-GB.0e9020d5d57ccd1d.js",
   "helm.de-DE": "immutable/helm-index.de-DE.40811605cf0bbc1e.js",
